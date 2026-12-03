@@ -1279,6 +1279,14 @@
       </a>
     </div>
     <div class="plan-col">
+      <a class="plan" href="#nutrition">
+        <div class="free-title">The Plate Method</div>
+        <div class="plan-note">1-page nutrition guide</div>
+        <div class="plan-desc">Build every meal in 30 seconds with your hand and a plate. Protein, carb, fat and veggie options on one page.</div>
+        <div class="plan-more">Get the plate guide &rarr;</div>
+      </a>
+    </div>
+    <div class="plan-col">
       <a class="plan" href="#newsletter">
         <div class="free-title">The Sunday 3</div>
         <div class="plan-note">weekly email · every Sunday</div>
@@ -1626,6 +1634,57 @@
   <a class="detail-back" href="#home"><span class="brand-mark small">WC</span>&larr; Back home</a>
 </div>
 
+<div class="wrap" id="page-nutrition" hidden>
+  <div class="detail-eyebrow">Free Nutrition Guide</div>
+  <h1 class="detail-title">THE PLATE<br>METHOD.</h1>
+  <p class="body-copy">Build every meal in 30 seconds. No counting, no apps. Just your hand and a plate.</p>
+
+  <div class="detail-items">
+    <div class="detail-item">
+      <div class="detail-item-num">01</div>
+      <div>
+        <div class="detail-item-title">The Plate and Hand Portions</div>
+        <div class="detail-item-desc">Half veggies, a quarter protein, a quarter carbs, a thumb of fat. Palms, fists and cupped hands instead of a food scale.</div>
+      </div>
+    </div>
+    <div class="detail-item">
+      <div class="detail-item-num" style="display:flex; align-items:flex-start; justify-content:center; padding-top:2px;"><svg viewBox="0 0 24 24" width="16" height="16" fill="var(--ink)"><path d="M12 2l2.9 6.9L22 9.5l-5.5 5 1.6 7.5L12 18.3 5.9 22l1.6-7.5L2 9.5l7.1-.6z"/></svg></div>
+      <div>
+        <div class="detail-item-title">40 Food Options, 5 Rules, 3 Plates</div>
+        <div class="detail-item-desc">Ten picks each for protein, carbs, fats and veggies, the 5 rules I eat by, and 3 plates that take 10 minutes.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="detail-cta">
+    <p class="body-copy">Drop your first name and email and I'll send it over.</p>
+    <form class="nl-form" id="nutrition-form" action="https://app.kit.com/forms/10280067/subscriptions" method="post">
+      <input class="nl-input" type="text" name="fields[first_name]" placeholder="First name" autocomplete="given-name" required>
+      <input class="nl-input" type="email" name="email_address" placeholder="Email address" autocomplete="email" required>
+      <button class="btn fill nl-btn" type="submit">Send Me the Plate Method</button>
+      <p class="nl-note">Free. You'll also get The Sunday 3, my free weekly email with 3 workouts for your week. Unsubscribe anytime.</p>
+      <p class="nl-error" id="nutrition-error" hidden>Something went wrong. Please try again.</p>
+    </form>
+  </div>
+  <p class="fw-alt">Looking for something else? <a href="#freebies">See all the free stuff</a>.</p>
+
+  <a class="detail-back" href="#home"><span class="brand-mark small">WC</span>&larr; Back home</a>
+</div>
+
+<div class="wrap" id="page-nutrition-thanks" hidden>
+  <div class="detail-eyebrow">It's On Its Way</div>
+  <h1 class="detail-title">CHECK YOUR INBOX.</h1>
+  <p class="body-copy">The Plate Method is headed to your email now. If you don't see it in a few minutes, check your Promotions or Spam folder. Can't wait? Grab it right here.</p>
+
+  <div class="detail-cta">
+    <a class="btn fill" href="/The-Plate-Method-Westin-Crosby.pdf" target="_blank" rel="noopener">Download The Plate Method</a>
+    <p class="body-copy" style="margin-top:18px;">Want your nutrition dialed in for your goal?</p>
+    <a class="btn outline" href="#coaching">See 1:1 Coaching</a>
+  </div>
+
+  <a class="detail-back" href="#home"><span class="brand-mark small">WC</span>&larr; Back home</a>
+</div>
+
 <div class="wrap" id="page-vault" hidden>
   <div class="detail-eyebrow">Self-Guided 8-Week Programs — Pick Your Edition</div>
   <h1 class="detail-title">30-MINUTE<br>STRONG.</h1>
@@ -1877,7 +1936,7 @@
 
 <script>
   (function(){
-    var pageIds = ['page-home','page-programs','page-about','page-coaching','page-programming','page-free','page-vault','page-partners','page-newsletter','page-newsletter-thanks','page-core','page-core-thanks','page-top10','page-top10-thanks','page-free-thanks','page-freebies','page-gear','page-landmine','page-landmine-thanks'];
+    var pageIds = ['page-home','page-programs','page-about','page-coaching','page-programming','page-free','page-vault','page-partners','page-newsletter','page-newsletter-thanks','page-core','page-core-thanks','page-top10','page-top10-thanks','page-free-thanks','page-freebies','page-gear','page-landmine','page-landmine-thanks','page-nutrition','page-nutrition-thanks'];
     var routes = {
       '#home': 'page-home',
       '#programs': 'page-programs',
@@ -1897,6 +1956,8 @@
       '#core-thanks': 'page-core-thanks',
       '#landmine': 'page-landmine',
       '#landmine-thanks': 'page-landmine-thanks',
+      '#nutrition': 'page-nutrition',
+      '#nutrition-thanks': 'page-nutrition-thanks',
       '#top10': 'page-top10',
       '#workouts': 'page-top10',
       '#top10-thanks': 'page-top10-thanks',
@@ -1908,7 +1969,7 @@
       '#strong': 'page-vault'
     };
     function showPage(){
-      var paths = {'/strong':'#vault','/free-week':'#free','/programs':'#vault','/partners':'#partners','/vault':'#vault','/options':'#programs','/newsletter':'#newsletter','/weekly':'#newsletter','/core':'#core','/abs':'#core','/top10':'#top10','/workouts':'#top10','/free':'#freebies','/freebies':'#freebies','/gear':'#gear','/codes':'#gear','/landmine':'#landmine'};
+      var paths = {'/strong':'#vault','/free-week':'#free','/programs':'#vault','/partners':'#partners','/vault':'#vault','/options':'#programs','/newsletter':'#newsletter','/weekly':'#newsletter','/core':'#core','/abs':'#core','/top10':'#top10','/workouts':'#top10','/free':'#freebies','/freebies':'#freebies','/gear':'#gear','/codes':'#gear','/landmine':'#landmine','/nutrition':'#nutrition','/plate':'#nutrition'};
       var hash = location.hash || paths[location.pathname.replace(/\/$/,'')] || '#home';
       var target = routes[hash] || 'page-home';
       pageIds.forEach(function(id){
@@ -1935,7 +1996,7 @@
       try { src = new URLSearchParams(location.search).get('src'); } catch(e) {}
       try { if (src) { sessionStorage.setItem('wc_src', src); } else { src = sessionStorage.getItem('wc_src'); } } catch(e) {}
       if (src !== 'follow') { return; }
-      ['fw-form','top10-form','core-form','landmine-form','nl-form'].forEach(function(id){
+      ['fw-form','top10-form','core-form','landmine-form','nutrition-form','nl-form'].forEach(function(id){
         var f = document.getElementById(id);
         if (!f) { return; }
         var i = document.createElement('input');
@@ -1999,6 +2060,21 @@
         btn.disabled = true; err.hidden = true;
         fetch(landmineForm.action, { method:'POST', body:new FormData(landmineForm), mode:'no-cors' })
           .then(function(){ location.hash = '#landmine-thanks'; landmineForm.reset(); })
+          .catch(function(){ err.hidden = false; })
+          .then(function(){ btn.disabled = false; });
+      });
+    }
+
+    var nutritionForm = document.getElementById('nutrition-form');
+    if (nutritionForm) {
+      nutritionForm.addEventListener('submit', function(e){
+        if (!window.fetch || !window.FormData) { return; }
+        e.preventDefault();
+        var btn = nutritionForm.querySelector('button');
+        var err = document.getElementById('nutrition-error');
+        btn.disabled = true; err.hidden = true;
+        fetch(nutritionForm.action, { method:'POST', body:new FormData(nutritionForm), mode:'no-cors' })
+          .then(function(){ location.hash = '#nutrition-thanks'; nutritionForm.reset(); })
           .catch(function(){ err.hidden = false; })
           .then(function(){ btn.disabled = false; });
       });
